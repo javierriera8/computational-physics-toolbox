@@ -1,0 +1,18 @@
+# --- Fortran Build Artifacts ---
+*.o
+*.mod
+*.smod
+*.fmod
+
+# --- Executables ---
+*.exe
+*.out
+*.app
+physics_toolbox
+
+# --- System & Editor Junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+*.sublime-workspace
+*.sublime-project
